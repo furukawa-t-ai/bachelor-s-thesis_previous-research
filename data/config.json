@@ -1,6 +1,6 @@
 {
   "siteTitle": "先行研究のはじめ方",
-  "siteSubtitle": "卒業研究に取り掛かる前の5日間ワーク",
+  "siteSubtitle": "卒業研究に取り掛かる前のワーク",
   "storagePrefix": "thesisMaterial.v1.",
   "startDate": "",
   "submitGuide": "Google Classroomの課題で指定されたドキュメントを開き、提出用テキストを貼り付けて提出してください。",
@@ -8,11 +8,11 @@
   "maxPapers": 5,
   "maxOwnPapers": 2,
   "schedule": [
-    { "day": 1, "title": "はじめに、Step1", "minutes": "60分", "routes": ["intro", "step1"] },
-    { "day": 2, "title": "論文を探して2本以上選んで読む、Step2（記録）", "minutes": "90〜120分", "routes": ["intro", "step2"] },
-    { "day": 3, "title": "Step3、Step4", "minutes": "90分", "routes": ["step3", "step4"] },
-    { "day": 4, "title": "Step5", "minutes": "60分", "routes": ["step5"] },
-    { "day": 5, "title": "Step6、提出用テキストの作成と貼り付け", "minutes": "60分", "routes": ["step6"] }
+    { "day": 1, "title": "はじめに、Step1", "routes": ["intro", "step1"] },
+    { "day": 2, "title": "論文を探して2本以上選んで読む、Step2（記録）", "routes": ["intro", "step2"] },
+    { "day": 3, "title": "Step3、Step4", "routes": ["step3", "step4"] },
+    { "day": 4, "title": "Step5", "routes": ["step5"] },
+    { "day": 5, "title": "Step6、提出用テキストの作成と貼り付け", "routes": ["step6"] }
   ],
   "sheet": {
     "sheetName": "シート1",
