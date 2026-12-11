@@ -62,7 +62,7 @@
         statusObj ? h('span', { class: 'nav-status st-' + statusObj.code, text: statusObj.icon + ' ' + statusObj.label }) : null);
       return h('li', null, a);
     }
-    nav.appendChild(item('#/', 'トップ（5日間の進め方）', null, 'top'));
+    nav.appendChild(item('#/', 'トップ（進め方）', null, 'top'));
     DATA.steps.forEach(function (s) { nav.appendChild(item('#/' + s.id, navTitle(s), Progress.stepStatus(s), s.id)); });
     nav.appendChild(item('#/backup', 'バックアップとリセット', null, 'backup'));
     nav.appendChild(item('#/about', 'このサイトについて', null, 'about'));
@@ -255,10 +255,10 @@
     var day = Math.floor((now - start) / 86400000) + 1;
     var sch = DATA.config.schedule;
     if (day < 1) return h('p', { class: 'today', text: '宿題は' + sd + 'から始まります。' });
-    if (day > sch.length) return h('p', { class: 'today', text: '5日間の期間が過ぎました。提出用テキストの貼り付けを確認しましょう。' });
+    if (day > sch.length) return h('p', { class: 'today', text: '予定の期間が過ぎました。提出用テキストの貼り付けを確認しましょう。' });
     var d = sch[day - 1];
-    return h('div', { class: 'today' }, h('p', { class: 'model-sub', text: '今日の目安（' + day + '日目）' }),
-      h('p', null, d.title + '（' + d.minutes + '）　', d.routes.map(function (r) { return h('a', { href: '#/' + r, class: 'btn btn-small', text: navTitle(stepById(r)) + 'へ' }); })));
+    return h('div', { class: 'today' }, h('p', { class: 'model-sub', text: '今日の目安' }),
+      h('p', null, d.title + '　', d.routes.map(function (r) { return h('a', { href: '#/' + r, class: 'btn btn-small', text: navTitle(stepById(r)) + 'へ' }); })));
   }
 
   function renderTop(main) {
@@ -268,15 +268,14 @@
       h('p', { class: 'lead', text: cfg.siteSubtitle }),
       h('p', { text: '卒業研究に取り掛かる前に、先行研究の読み方・記録のつけ方・問いの立て方・引用の書き方を、課題に取り組みながら学びます。最後に、研究の方向性（500字程度）を書いて提出します。' }),
       todayGuide(),
-      h('h2', { text: '5日間の進め方' }),
-      h('div', { class: 'table-wrap', tabindex: '0', role: 'region', 'aria-label': '5日間の進め方' },
+      h('h2', { text: '進め方' }),
+      h('div', { class: 'table-wrap', tabindex: '0', role: 'region', 'aria-label': '進め方' },
         h('table', { class: 'table' },
-          h('caption', { text: '5日間の目安' }),
-          h('thead', null, h('tr', null, h('th', { scope: 'col', text: '日' }), h('th', { scope: 'col', text: '取り組み' }), h('th', { scope: 'col', text: '目安' }))),
+          h('caption', { text: '取り組む順番' }),
+          h('thead', null, h('tr', null, h('th', { scope: 'col', text: '順番' }), h('th', { scope: 'col', text: '取り組み' }))),
           h('tbody', null, cfg.schedule.map(function (d) {
-            return h('tr', null, h('th', { scope: 'row', text: d.day + '日目' }),
-              h('td', null, d.title, h('br'), d.routes.map(function (r, i) { return [i ? '・' : '', h('a', { href: '#/' + r, text: navTitle(stepById(r)) })]; })),
-              h('td', { text: d.minutes }));
+            return h('tr', null, h('th', { scope: 'row', text: String(d.day) }),
+              h('td', null, d.title, h('br'), d.routes.map(function (r, i) { return [i ? '・' : '', h('a', { href: '#/' + r, text: navTitle(stepById(r)) })]; })));
           })))),
       h('h2', { text: 'ステップの一覧' }),
       h('ol', { class: 'step-list' }, DATA.steps.map(function (s) {
