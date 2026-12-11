@@ -126,7 +126,6 @@
       h('p', { class: 'task-meta' },
         task.required ? badge('必須', 'required') : badge('任意', 'optional'),
         k ? badge(TYPE_LABEL[k]) : null,
-        task.minutes ? badge('目安' + task.minutes + '分') : null,
         task.fictional ? fictionalBadge() : null,
         task.required ? h('span', { class: 'task-status', 'data-status-for': task.id }) : null));
   }
