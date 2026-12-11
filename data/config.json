@@ -1,0 +1,49 @@
+{
+  "siteTitle": "先行研究のはじめ方",
+  "siteSubtitle": "卒業研究に取り掛かる前の5日間ワーク",
+  "storagePrefix": "thesisMaterial.v1.",
+  "startDate": "",
+  "submitGuide": "Google Classroomの課題で指定されたドキュメントを開き、提出用テキストを貼り付けて提出してください。",
+  "minPapers": 2,
+  "maxPapers": 5,
+  "maxOwnPapers": 2,
+  "schedule": [
+    { "day": 1, "title": "はじめに、Step1", "minutes": "60分", "routes": ["intro", "step1"] },
+    { "day": 2, "title": "論文を探して2本以上選んで読む、Step2（記録）", "minutes": "90〜120分", "routes": ["intro", "step2"] },
+    { "day": 3, "title": "Step3、Step4", "minutes": "90分", "routes": ["step3", "step4"] },
+    { "day": 4, "title": "Step5", "minutes": "60分", "routes": ["step5"] },
+    { "day": 5, "title": "Step6、提出用テキストの作成と貼り付け", "minutes": "60分", "routes": ["step6"] }
+  ],
+  "sheet": {
+    "sheetName": "シート1",
+    "rows": 15,
+    "cols": 27,
+    "columns": [
+      { "key": "no", "label": "No.", "col": "A", "copy": false, "help": "連番。シートに貼り付けたあと、自分で入力します。" },
+      { "key": "authorYear", "label": "著者（年号）", "col": "B", "copy": true, "help": "ハーバード方式で書きます（例：成蹊・相川（2024））。複数著者の書き方はStep5を参照。" },
+      { "key": "journal", "label": "雑誌名", "col": "C", "copy": true, "help": "論文が載っている雑誌の名前。" },
+      { "key": "issue", "label": "問題意識", "col": "D", "copy": true, "help": "著者が何を問題だと考えたか。主に緒言から探します。" },
+      { "key": "theory", "label": "基盤となる理論", "col": "E", "copy": true, "help": "研究の土台にしている理論や枠組み。書かれていない場合は「明記なし」と書きます。" },
+      { "key": "purpose", "label": "研究の目的", "col": "F", "copy": true, "help": "「本研究の目的は〜」の文。緒言の終わりや要旨にあります。" },
+      { "key": "variables", "label": "従属変数と主な独立変数", "col": "G", "copy": true, "help": "従属変数＝結果として説明したいもの、独立変数＝説明に使うもの。質的研究では「着目する現象・概念」と読み替えてかまいません。独立変数がない研究もあります（Step3）。" },
+      { "key": "method", "label": "方法", "col": "H", "copy": true, "help": "誰を（対象と人数）、どのように調べたか（調査・分析の方法）。" },
+      { "key": "result", "label": "結果", "col": "I", "copy": true, "help": "主な発見。結果と結論から探します。" },
+      { "key": "limitation", "label": "限界", "col": "J", "copy": true, "help": "著者自身が述べている研究の限界。考察または結論から探します。" },
+      { "key": "memo", "label": "備考（その他メモ）", "col": "K", "copy": true, "help": "今後の課題、気づいたこと、自分のテーマとの関係など。" }
+    ]
+  },
+  "wordLimits": {
+    "final": { "min": 450, "target": 500, "max": 550 },
+    "countRule": "空白と改行を除いた文字数で数えます。"
+  },
+  "citation": {
+    "listAuthorSeparatorJa": ", ",
+    "inTextTwoAuthorsSeparatorJa": "・",
+    "inTextTwoAuthorsSeparatorEn": " & ",
+    "inTextEtAlFrom": 3,
+    "inTextEtAlJa": "ほか",
+    "inTextEtAlEn": " et al.",
+    "subtitleSeparator": "：",
+    "decidedNote": "2026-12-11 教員決定：一覧の複数著者は「, 」区切り、本文中は3名以上で「筆頭著者ほか」、副題の区切りは全角「：」、号のない雑誌は「巻：頁」。本文中の2名著者は「著者・著者（年号）」。"
+  }
+}
